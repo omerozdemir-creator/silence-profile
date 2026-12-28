@@ -489,6 +489,44 @@ input[type="range"]::-moz-range-thumb {
 .player #volume { min-width: 0; }
 #localMusic { display: none; }
 
+.profile-quote {
+  margin: 14px auto 0;
+  padding: 0 12px;
+  text-align: center;
+}
+
+.quote-text {
+  margin: 0;
+  color: #e4efff;
+  font-family: "Manrope", sans-serif;
+  font-size: 11px;
+  font-style: italic;
+  font-weight: 700;
+  line-height: 1.65;
+  letter-spacing: .25px;
+  text-shadow: 0 0 12px rgba(173, 202, 255, .18);
+}
+
+.quote-word,
+.profile-quote cite {
+  opacity: 0;
+}
+
+.profile-quote.is-visible .quote-word,
+.profile-quote.is-visible cite {
+  animation: quote-word-in .42s ease forwards;
+}
+
+.profile-quote cite {
+  display: block;
+  margin-top: 7px;
+  color: #a4bbd3;
+  font-size: 8px;
+  font-style: normal;
+  letter-spacing: 1.4px;
+  animation-delay: var(--cite-delay);
+}
+
 .toast {
   position: fixed;
   z-index: 5;
@@ -511,6 +549,7 @@ input[type="range"]::-moz-range-thumb {
 @keyframes ambient-drift { to { transform: translate3d(2%, -1%, 0) scale(1.04); } }
 @keyframes card-enter { from { opacity: 0; transform: translate(-50%, -44%); } to { opacity: 1; transform: translate(-50%, -48%); } }
 @keyframes equalize { from { height: 3px; } to { height: 10px; } }
+@keyframes quote-word-in { from { opacity: 0; transform: translateY(5px); } to { opacity: 1; transform: translateY(0); } }
 
 
 @media (max-height: 820px) {

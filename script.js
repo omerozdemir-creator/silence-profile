@@ -68,6 +68,8 @@ const musicButton = document.getElementById("musicButton");
 const welcomeScreen = document.getElementById("welcomeScreen");
 const enterButton = document.getElementById("enterButton");
 const welcomeClock = document.getElementById("welcomeClock");
+const profileQuote = document.getElementById("profileQuote");
+const quoteText = document.getElementById("quoteText");
 const playerPanel = document.querySelector(".player");
 const musicStatus = document.getElementById("musicStatus");
 const volume = document.getElementById("volume");
@@ -77,6 +79,17 @@ const playToggle = document.getElementById("playToggle");
 const localMusic = document.getElementById("localMusic");
 let hasEntered = false;
 let isMuted = false;
+
+const quoteWords = quoteText.textContent.trim().split(/\s+/);
+quoteText.textContent = "";
+quoteWords.forEach((word, index) => {
+  const wordElement = document.createElement("span");
+  wordElement.className = "quote-word";
+  wordElement.textContent = word + (index < quoteWords.length - 1 ? " " : "");
+  wordElement.style.animationDelay = `${index * 0.16}s`;
+  quoteText.appendChild(wordElement);
+});
+profileQuote.style.setProperty("--cite-delay", `${quoteWords.length * 0.16}s`);
 
 const welcomeClockFormatter = new Intl.DateTimeFormat("tr-TR", {
   hour: "2-digit",
@@ -149,6 +162,7 @@ welcomeScreen.addEventListener("click", () => {
   hasEntered = true;
   document.body.classList.remove("gate-closed");
   welcomeScreen.classList.add("leaving");
+  profileQuote.classList.add("is-visible");
   enterButton.disabled = true;
   enterButton.querySelector("span").textContent = "HOŞ GELDİN";
   if (localMusic.src) toggleAudio();
