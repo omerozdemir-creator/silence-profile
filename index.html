@@ -1,0 +1,107 @@
+<!doctype html>
+<html lang="tr">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Silence</title>
+  <meta name="description" content="Silence — developer profile, Discord presence and links." />
+  <meta name="theme-color" content="#07152b" />
+  <meta property="og:title" content="Silence" />
+  <meta property="og:description" content="Developer profile • Discord presence • Links" />
+  <meta property="og:type" content="website" />
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;500;600;700&family=Manrope:wght@600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body class="gate-closed">
+  <canvas id="stars" aria-hidden="true"></canvas>
+  <div class="grid-floor" aria-hidden="true"></div>
+  <section class="welcome-screen" id="welcomeScreen" role="dialog" aria-modal="true" aria-label="Silence profiline giriş">
+    <div class="welcome-card">
+      <button class="enter-button" id="enterButton" type="button">
+        <span>[ girmek için tıkla ]</span>
+      </button>
+    </div>
+    <span class="welcome-corner corner-tl" aria-hidden="true"></span>
+    <span class="welcome-corner corner-tr" aria-hidden="true"></span>
+    <span class="welcome-corner corner-bl" aria-hidden="true"></span>
+    <span class="welcome-corner corner-br" aria-hidden="true"></span>
+  </section>
+  <button class="theme-toggle" id="themeToggle" type="button" aria-label="Renk temasını değiştir" title="Renk temasını değiştir">
+    <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3a9 9 0 1 0 0 18h1.2a2 2 0 0 0 1.4-3.4 1.5 1.5 0 0 1 1-2.6H18a3 3 0 0 0 3-3c0-5-4-9-9-9Zm-5.2 9a1.3 1.3 0 1 1 0-2.6 1.3 1.3 0 0 1 0 2.6Zm3.2-3a1.3 1.3 0 1 1 0-2.6 1.3 1.3 0 0 1 0 2.6Zm4 0a1.3 1.3 0 1 1 0-2.6 1.3 1.3 0 0 1 0 2.6Zm3 3a1.3 1.3 0 1 1 0-2.6 1.3 1.3 0 0 1 0 2.6Z"/></svg>
+  </button>
+  <main class="card" aria-label="Silence developer profile">
+    <section class="profile">
+      <div class="avatar-wrap">
+        <img id="discordAvatar" class="avatar discord-avatar" src="https://cdn.discordapp.com/embed/avatars/0.png" alt="Discord avatar">
+        <svg class="avatar" viewBox="0 0 120 120" role="img" aria-label="Avatar" hidden>
+          <circle cx="60" cy="60" r="58" fill="#3ea5e8"/>
+          <circle cx="60" cy="60" r="48" fill="#2a86c7" opacity=".7"/>
+          <path d="M35 104c2-22 10-31 25-31s23 9 25 31H35z" fill="#17649b"/>
+          <path d="M46 72c3 10 9 16 14 16s11-6 14-16l-7-7H53l-7 7z" fill="#62baf2"/>
+          <ellipse cx="60" cy="43" rx="17" ry="21" fill="#66baf0"/>
+          <path d="M43 41c1-15 8-23 17-23 11 0 17 8 17 23-5-5-9-8-17-9-7 1-12 4-17 9z" fill="#1e75ad"/>
+          <path d="M51 26c5-7 13-8 18-3 3 3 3 8 1 12-3-4-8-5-14-4-2 0-4 1-6 3l1-8z" fill="#1a5f91"/>
+          <path d="M60 65l-5-6 5-5 5 5-5 6z" fill="#8bd1fb"/>
+        </svg>
+        <span class="status"></span>
+      </div>
+      <h1>FV2A</h1>
+    </section>
+
+    <div class="discord">fv2a : <b>dc.gg/fv2a</b></div>
+    <div class="role">DEVELOPER</div>
+
+    <div class="tech">
+      <span>HTML</span><span>CSS</span><span>JAVASCRIPT</span><span>PYTHON</span><span>C++</span><span>AI</span><span>NODE.JS</span>
+    </div>
+
+    <article class="activity">
+      <div class="app-icon" aria-hidden="true">PC</div>
+      <div class="activity-copy">
+        <span class="eyebrow">DURUM</span>
+        <strong id="presence">Aktif</strong>
+        <small>Bilgisayarımda çalışıyorum • pc</small>
+        <em>dc.gg/fv2a</em>
+      </div>
+    </article>
+
+    <nav class="dock" aria-label="Social links">
+      <a href="https://discord.com/users/375312395947474944" target="_blank" rel="noreferrer" aria-label="Discord profili aç" title="Discord profili">
+        <svg viewBox="0 0 24 24"><path d="M8.1 9.2c.9-.4 1.9-.6 3-.7l.4.8c.5-.1 1-.1 1.5 0l.4-.8c1.1.1 2.1.3 3 .7.8 2 1.2 4 1.1 6-.9.7-2 1.2-3.1 1.5l-.7-1c.4-.2.8-.4 1.1-.7-2.1 1-4.4 1-6.5 0 .3.3.7.5 1.1.7l-.7 1c-1.1-.3-2.2-.8-3.1-1.5-.1-2.4.3-4.4 1.1-6zm1.8 5.2c.7 0 1.2-.6 1.2-1.4s-.5-1.4-1.2-1.4-1.2.6-1.2 1.4.5 1.4 1.2 1.4zm4.2 0c.7 0 1.2-.6 1.2-1.4s-.5-1.4-1.2-1.4-1.2.6-1.2 1.4.5 1.4 1.2 1.4z"/></svg>
+      </a>
+      <a href="#musicVideo" id="musicButton" aria-label="Müzik oynatıcısına git" title="Müzik oynatıcısına git">
+        <svg viewBox="0 0 24 24"><path d="M9 18V6l11-2v12.1A3.5 3.5 0 1 1 18 13V7l-7 1.2V16a3.5 3.5 0 1 1-2-3.2z"/></svg>
+      </a>
+      <a href="#" class="copy-action" data-copy="375312395947474944" aria-label="Discord ID'sini kopyala" title="Discord ID'sini kopyala">
+        <svg viewBox="0 0 24 24"><path d="m8.5 7-5 5 5 5m7-10 5 5-5 5M14 4l-4 16" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg>
+      </a>
+      <a href="#" class="copy-action" data-copy="fv2a" aria-label="Discord kullanıcı adını kopyala" title="Discord kullanıcı adını kopyala">
+        <svg viewBox="0 0 24 24"><rect x="8" y="8" width="11" height="11" rx="2"/><path d="M16 8V6a2 2 0 0 0-2-2H6a2 2 0 0 0-2 2v8a2 2 0 0 0 2 2h2" fill="none" stroke="currentColor" stroke-width="1.8"/></svg>
+      </a>
+      <a href="#" id="shareButton" aria-label="Profili paylaş" title="Profili paylaş">
+        <svg viewBox="0 0 24 24"><circle cx="18" cy="5" r="3"/><circle cx="6" cy="12" r="3"/><circle cx="18" cy="19" r="3"/><path d="m8.7 10.7 6.6-4.3m-6.6 6.9 6.6 4.2" fill="none" stroke="currentColor" stroke-width="1.8"/></svg>
+      </a>
+    </nav>
+
+    <section class="player" id="musicVideo">
+      <div class="player-top">
+        <span class="listen-dot" aria-hidden="true"></span>
+        <span class="listen-link" id="musicStatus">MÜZİK BEKLEMEDE</span>
+      </div>
+      <div class="caption" id="trackTitle">MALA (feat. Anuel Aa)</div>
+      <div class="player-controls">
+        <button class="volume" id="muteButton" type="button" aria-label="Sesi kapat" title="Sesi kapat">◖</button>
+        <input id="volume" type="range" min="0" max="100" value="20" aria-label="Ses seviyesi">
+        <span id="volumeValue">20%</span>
+        <button class="play-toggle" id="playToggle" type="button" aria-label="Müziği oynat" title="Müziği oynat">▶</button>
+      </div>
+    </section>
+  </main>
+
+  <div class="toast" id="toast" role="status" aria-live="polite"></div>
+  <audio id="localMusic" src="music.mp3" preload="auto" loop></audio>
+  <script src="script.js"></script>
+</body>
+</html>
