@@ -161,34 +161,6 @@ document.querySelectorAll(".copy-action").forEach((button) => {
   });
 });
 
-const themeToggle = document.getElementById("themeToggle");
-const themes = ["blue", "lavender", "mint"];
-
-function applyTheme(theme) {
-  document.body.classList.remove("lavender", "mint");
-  if (theme !== "blue") document.body.classList.add(theme);
-  document.querySelector('meta[name="theme-color"]').content =
-    theme === "lavender" ? "#17102b" : theme === "mint" ? "#08262c" : "#07152b";
-}
-
-themeToggle.addEventListener("click", () => {
-  const current = themes.find(theme => document.body.classList.contains(theme)) || "blue";
-  const next = themes[(themes.indexOf(current) + 1) % themes.length];
-  applyTheme(next);
-  try {
-    localStorage.setItem("profile-theme", next);
-  } catch (error) {
-    console.warn("Tema tercihi kaydedilemedi:", error);
-  }
-});
-
-try {
-  const savedTheme = localStorage.getItem("profile-theme");
-  if (themes.includes(savedTheme)) applyTheme(savedTheme);
-} catch (error) {
-  console.warn("Tema tercihi okunamadı:", error);
-}
-
 document.addEventListener("pointermove", event => {
   document.body.style.setProperty("--pointer-x", `${event.clientX}px`);
   document.body.style.setProperty("--pointer-y", `${event.clientY}px`);
