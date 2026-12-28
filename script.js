@@ -128,7 +128,7 @@ function toggleAudio() {
   }
 }
 
-enterButton.addEventListener("click", () => {
+welcomeScreen.addEventListener("click", () => {
   if (hasEntered) return;
   hasEntered = true;
   document.body.classList.remove("gate-closed");
