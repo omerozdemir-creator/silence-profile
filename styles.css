@@ -491,7 +491,12 @@ input[type="range"]::-moz-range-thumb {
 
 .profile-quote {
   margin: 14px auto 0;
-  padding: 0 12px;
+  padding: 11px 15px 10px;
+  border: 1px solid rgba(var(--accent-rgb), .17);
+  border-radius: 12px;
+  background: rgba(8, 24, 48, .58);
+  box-shadow: inset 0 1px rgba(145, 210, 255, .04), 0 8px 20px rgba(0, 7, 20, .18);
+  backdrop-filter: blur(7px);
   text-align: center;
 }
 
@@ -524,6 +529,7 @@ input[type="range"]::-moz-range-thumb {
   font-size: 8px;
   font-style: normal;
   letter-spacing: 1.4px;
+  text-align: right;
   animation-delay: var(--cite-delay);
 }
 

@@ -196,29 +196,6 @@ document.addEventListener("pointermove", event => {
   document.body.style.setProperty("--pointer-y", `${event.clientY}px`);
 }, { passive: true });
 
-document.getElementById("shareButton").addEventListener("click", async event => {
-  event.preventDefault();
-  const shareData = { title: "Silence", text: "Silence profilime göz at:", url: location.href };
-  if (navigator.share) {
-    try {
-      await navigator.share(shareData);
-    } catch (error) {
-      if (error.name !== "AbortError") {
-        console.warn("Profil paylaşılamadı:", error);
-        showToast("Paylaşım açılamadı");
-      }
-    }
-    return;
-  }
-  try {
-    await navigator.clipboard.writeText(location.href);
-    showToast("Profil bağlantısı kopyalandı");
-  } catch (error) {
-    console.warn("Profil bağlantısı kopyalanamadı:", error);
-    showToast("Bağlantı kopyalanamadı");
-  }
-});
-
 async function syncDiscord() {
   try {
     const response = await fetch("https://api.lanyard.rest/v1/users/375312395947474944", {
