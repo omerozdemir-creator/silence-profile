@@ -67,6 +67,7 @@ const presence = document.getElementById("presence");
 const musicButton = document.getElementById("musicButton");
 const welcomeScreen = document.getElementById("welcomeScreen");
 const enterButton = document.getElementById("enterButton");
+const welcomeClock = document.getElementById("welcomeClock");
 const playerPanel = document.querySelector(".player");
 const musicStatus = document.getElementById("musicStatus");
 const volume = document.getElementById("volume");
@@ -76,6 +77,21 @@ const playToggle = document.getElementById("playToggle");
 const localMusic = document.getElementById("localMusic");
 let hasEntered = false;
 let isMuted = false;
+
+const welcomeClockFormatter = new Intl.DateTimeFormat("tr-TR", {
+  hour: "2-digit",
+  minute: "2-digit",
+  second: "2-digit"
+});
+
+function updateWelcomeClock() {
+  const now = new Date();
+  welcomeClock.dateTime = now.toISOString();
+  welcomeClock.textContent = welcomeClockFormatter.format(now);
+}
+
+updateWelcomeClock();
+window.setInterval(updateWelcomeClock, 1000);
 
 function updateVolume() {
   const level = Number(volume.value);
